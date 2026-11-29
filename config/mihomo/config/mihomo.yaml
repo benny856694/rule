@@ -266,24 +266,6 @@ dns:
     - rule-set:microsoftcn_domain
     - rule-set:applecn_domain
     - rule-set:steamcn_domain
-    - "guzzoni.apple.com"
-    - "+.guzzoni.apple.com"
-    - "+.siri.apple.com"
-    - "dejavu.apple.com"
-    - "sequoia.apple.com"
-    - "+.smoot.apple.com"
-    - "+.push.apple.com"
-    - "gspe1-ssl.ls.apple.com"
-    - "+.issuer.apple.com"
-    - "+.ropes.apple.com"
-    - "mask-api.icloud.com"
-    - "mask.icloud.com"
-    - "mask-h2.icloud.com"
-    - "+.app.apple.com"
-    - "+.apple-relay.apple.com"
-    - "+.apple-relay.cloudflare.com"
-    - "+.apple-relay.fastly-edge.com"
-    - "+.apple-relay.akamaized.net"
 
 proxy-groups:
   - {
