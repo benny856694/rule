@@ -291,6 +291,8 @@ proxy-groups:
     }
 
 rules:
+  - DOMAIN,gs-loc.apple.com,REJECT #苹果虚拟定位
+  - DOMAIN,gs-loc-cn.apple.com,REJECT #苹果虚拟定位
   - RULE-SET,private_ip,直连,no-resolve
   - RULE-SET,private_domain,直连
   - RULE-SET,ai_domain,AI
