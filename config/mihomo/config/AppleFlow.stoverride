@@ -24,7 +24,7 @@ dns:
     - "+.apple-relay.fastly-edge.com"
     - "+.apple-relay.akamaized.net"
 
-rule-providers:
++rule-providers:
   appleflow-siri-direct:
     type: http
     behavior: classical
