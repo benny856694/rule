@@ -46,6 +46,6 @@ rule-providers:
 
 # 请置于 GEOSITE,apple,DIRECT / GEOIP,CN,DIRECT 之前：
 +rules:
-  - RULE-SET,appleflow-siri-direct,DIRECT
+  - RULE-SET,appleflow-siri-direct,office
   - RULE-SET,appleflow-pcc,office
   - RULE-SET,appleflow-ai-ext,office
