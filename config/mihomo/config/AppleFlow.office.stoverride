@@ -49,7 +49,7 @@ rules-:
   - 'AND,((RULE-SET,cn!_domain),(DST-PORT,443),(NETWORK,UDP)),REJECT'
 
 +rules:
-  - RULE-SET,appleflow-siri-direct,office
+  - RULE-SET,appleflow-siri-direct,DIRECT
   - RULE-SET,appleflow-pcc,office
   - RULE-SET,appleflow-ai-ext,office
   - DOMAIN,gs-loc.apple.com,REJECT #苹果虚拟定位
