@@ -45,7 +45,12 @@ rule-providers:
     path: ./ruleset/appleflow-ai-ext.yaml
 
 # 请置于 GEOSITE,apple,DIRECT / GEOIP,CN,DIRECT 之前：
+rules-:
+  - 'AND,((RULE-SET,cn!_domain),(DST-PORT,443),(NETWORK,UDP)),REJECT'
+
 +rules:
   - RULE-SET,appleflow-siri-direct,office
   - RULE-SET,appleflow-pcc,office
   - RULE-SET,appleflow-ai-ext,office
+  - DOMAIN,gs-loc.apple.com,REJECT #苹果虚拟定位
+  - DOMAIN,gs-loc-cn.apple.com,REJECT #苹果虚拟定位
