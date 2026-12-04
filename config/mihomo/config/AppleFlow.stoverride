@@ -55,3 +55,4 @@ rules-:
   - DOMAIN,gs-loc.apple.com,REJECT #苹果虚拟定位
   - DOMAIN,gs-loc-cn.apple.com,REJECT #苹果虚拟定位
   - DOMAIN,www.bing.com,DIRECT
+  - DOMAIN-SUFFIX,antigravity.google,香港故转
